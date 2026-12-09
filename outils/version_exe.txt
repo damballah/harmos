@@ -1,0 +1,29 @@
+# Informations de version de Harmos.exe (fichier généré par outils/version_exe.py, ne pas modifier à la main)
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(0, 17, 9, 0),
+    prodvers=(0, 17, 9, 0),
+    mask=0x3f,
+    flags=0x2,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('040C04B0', [
+        StringStruct('CompanyName', 'https://damballah.github.io/harmos'),
+        StringStruct('FileDescription', 'Harmos'),
+        StringStruct('FileVersion', '0.17.9 bêta'),
+        StringStruct('InternalName', 'Harmos'),
+        StringStruct('LegalCopyright', '© 2026 Damballah Oueddo · Licence MIT'),
+        StringStruct('OriginalFilename', 'Harmos.exe'),
+        StringStruct('ProductName', 'Harmos'),
+        StringStruct('ProductVersion', '0.17.9 bêta'),
+        StringStruct('Comments', 'Gestionnaire de tâches local et open-source · https://damballah.github.io/harmos')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [0x040C, 1200])])
+  ]
+)
