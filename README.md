@@ -1,6 +1,6 @@
 # Harmos
 
-([./images/Harmos_miniature _horizontale.png](https://github.com/damballah/harmos/blob/main/images/Harmos_miniature%20_horizontale.png))
+![Harmos]([image.png](https://github.com/damballah/harmos/blob/main/images/Harmos_miniature%20_horizontale.png) "Harmos")
 
 Gestionnaire de tâches professionnel, **local et open-source** (licence MIT).
 Il tourne sur votre ordinateur, s'utilise dans le navigateur, et range toutes les données dans des dossiers lisibles. Rien n'est envoyé sur Internet.
