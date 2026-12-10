@@ -2,8 +2,9 @@
 
 ![Harmos](images/Harmos_miniature%20_horizontale.png)
 
-Harmos est gestionnaire de tâches professionnel, **local et open-source** (licence MIT).
-Il tourne sur votre ordinateur, s'utilise dans le navigateur, et range toutes les données dans des dossiers lisibles. Rien n'est envoyé sur Internet.
+Harmos (du grec ancien ἁρμός, « jointure » ou « assemblage ») désigne le point où les éléments s'emboîtent et s'articulent harmonieusement. Un nom qui reflète l'objectif de l'outil : relier vos notes, vos tâches et vos connaissances en un espace unique et cohérent. 
+
+**local et open-source** (licence MIT), il tourne sur votre ordinateur, s'utilise dans le navigateur, et range toutes les données dans des dossiers lisibles. Rien n'est envoyé sur Internet.
 
 Conceptualisé par **Damballah** — [github.com/damballah](https://github.com/damballah), réalisé avec **Claude Opus 5.5**
 Site web : [damballah.github.io/harmos](https://damballah.github.io/harmos)
