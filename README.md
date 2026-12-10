@@ -1,5 +1,7 @@
 # Harmos
 
+![Harmos](./images/Harmos_miniature _horizontale.png)
+
 Gestionnaire de tâches professionnel, **local et open-source** (licence MIT).
 Il tourne sur votre ordinateur, s'utilise dans le navigateur, et range toutes les données dans des dossiers lisibles. Rien n'est envoyé sur Internet.
 
